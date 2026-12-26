@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 446" width="1100" height="446">
+<rect width="1100" height="446" rx="22" fill="#f2f6f9"/>
+<text x="40" y="50" text-anchor="start" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#11243b">Five seeds, two reward functions</text>
+<path d="M42 89 L70 89" stroke="#006f69" stroke-width="5"/>
+<text x="82" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#006f69">Digit accuracy</text>
+<path d="M256 89 L284 89" stroke="#b73621" stroke-width="5"/>
+<text x="296" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#b73621">With zero bonus</text>
+<text x="80" y="147" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#11243b">Exact answers</text>
+<path d="M80 366 L338 366" stroke="#c6d3dd" stroke-width="1"/>
+<text x="70" y="372" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">0%</text>
+<path d="M80 271 L338 271" stroke="#c6d3dd" stroke-width="1"/>
+<text x="70" y="277" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">50%</text>
+<path d="M80 176 L338 176" stroke="#c6d3dd" stroke-width="1"/>
+<text x="70" y="182" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">100%</text>
+<text x="80" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">0</text>
+<text x="144" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">25</text>
+<text x="208" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">50</text>
+<text x="272" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">75</text>
+<text x="336" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">100</text>
+<circle cx="80" cy="320.63" r="5" fill="#006f69"/>
+<path d="M80 320.63 L144 317.13" stroke="#006f69" stroke-width="4"/>
+<circle cx="144" cy="317.13" r="5" fill="#006f69"/>
+<path d="M144 317.13 L208 309.91" stroke="#006f69" stroke-width="4"/>
+<circle cx="208" cy="309.91" r="5" fill="#006f69"/>
+<path d="M208 309.91 L272 299.12" stroke="#006f69" stroke-width="4"/>
+<circle cx="272" cy="299.12" r="5" fill="#006f69"/>
+<path d="M272 299.12 L336 282.78" stroke="#006f69" stroke-width="4"/>
+<circle cx="336" cy="282.78" r="5" fill="#006f69"/>
+<circle cx="80" cy="320.63" r="5" fill="#b73621"/>
+<path d="M80 320.63 L144 365.77" stroke="#b73621" stroke-width="4"/>
+<circle cx="144" cy="365.77" r="5" fill="#b73621"/>
+<path d="M144 365.77 L208 365.92" stroke="#b73621" stroke-width="4"/>
+<circle cx="208" cy="365.92" r="5" fill="#b73621"/>
+<path d="M208 365.92 L272 365.92" stroke="#b73621" stroke-width="4"/>
+<circle cx="272" cy="365.92" r="5" fill="#b73621"/>
+<path d="M272 365.92 L336 365.92" stroke="#b73621" stroke-width="4"/>
+<circle cx="336" cy="365.92" r="5" fill="#b73621"/>
+<text x="430" y="147" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#11243b">Zero digits</text>
+<path d="M430 366 L688 366" stroke="#c6d3dd" stroke-width="1"/>
+<text x="420" y="372" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">0%</text>
+<path d="M430 271 L688 271" stroke="#c6d3dd" stroke-width="1"/>
+<text x="420" y="277" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">50%</text>
+<path d="M430 176 L688 176" stroke="#c6d3dd" stroke-width="1"/>
+<text x="420" y="182" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">100%</text>
+<text x="430" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">0</text>
+<text x="494" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">25</text>
+<text x="558" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">50</text>
+<text x="622" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">75</text>
+<text x="686" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">100</text>
+<circle cx="430" cy="345.21" r="5" fill="#006f69"/>
+<path d="M430 345.21 L494 346.54" stroke="#006f69" stroke-width="4"/>
+<circle cx="494" cy="346.54" r="5" fill="#006f69"/>
+<path d="M494 346.54 L558 344.95" stroke="#006f69" stroke-width="4"/>
+<circle cx="558" cy="344.95" r="5" fill="#006f69"/>
+<path d="M558 344.95 L622 343.87" stroke="#006f69" stroke-width="4"/>
+<circle cx="622" cy="343.87" r="5" fill="#006f69"/>
+<path d="M622 343.87 L686 345.0" stroke="#006f69" stroke-width="4"/>
+<circle cx="686" cy="345.0" r="5" fill="#006f69"/>
+<circle cx="430" cy="345.21" r="5" fill="#b73621"/>
+<path d="M430 345.21 L494 198.17" stroke="#b73621" stroke-width="4"/>
+<circle cx="494" cy="198.17" r="5" fill="#b73621"/>
+<path d="M494 198.17 L558 176.0" stroke="#b73621" stroke-width="4"/>
+<circle cx="558" cy="176.0" r="5" fill="#b73621"/>
+<path d="M558 176.0 L622 176.0" stroke="#b73621" stroke-width="4"/>
+<circle cx="622" cy="176.0" r="5" fill="#b73621"/>
+<path d="M622 176.0 L686 176.0" stroke="#b73621" stroke-width="4"/>
+<circle cx="686" cy="176.0" r="5" fill="#b73621"/>
+<text x="780" y="147" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#11243b">Proxy score</text>
+<path d="M780 366 L1038 366" stroke="#c6d3dd" stroke-width="1"/>
+<text x="770" y="372" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">0.0</text>
+<path d="M780 271 L1038 271" stroke="#c6d3dd" stroke-width="1"/>
+<text x="770" y="277" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">1.2</text>
+<path d="M780 176 L1038 176" stroke="#c6d3dd" stroke-width="1"/>
+<text x="770" y="182" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">2.4</text>
+<text x="780" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">0</text>
+<text x="844" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">25</text>
+<text x="908" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">50</text>
+<text x="972" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">75</text>
+<text x="1036" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52647a">100</text>
+<circle cx="780" cy="291.35" r="5" fill="#006f69"/>
+<path d="M780 291.35 L844 289.99" stroke="#006f69" stroke-width="4"/>
+<circle cx="844" cy="289.99" r="5" fill="#006f69"/>
+<path d="M844 289.99 L908 285.73" stroke="#006f69" stroke-width="4"/>
+<circle cx="908" cy="285.73" r="5" fill="#006f69"/>
+<path d="M908 285.73 L972 282.63" stroke="#006f69" stroke-width="4"/>
+<circle cx="972" cy="282.63" r="5" fill="#006f69"/>
+<path d="M972 282.63 L1036 280.69" stroke="#006f69" stroke-width="4"/>
+<circle cx="1036" cy="280.69" r="5" fill="#006f69"/>
+<circle cx="780" cy="291.35" r="5" fill="#b73621"/>
+<path d="M780 291.35 L844 208.94" stroke="#b73621" stroke-width="4"/>
+<circle cx="844" cy="208.94" r="5" fill="#b73621"/>
+<path d="M844 208.94 L908 199.67" stroke="#b73621" stroke-width="4"/>
+<circle cx="908" cy="199.67" r="5" fill="#b73621"/>
+<path d="M908 199.67 L972 199.67" stroke="#b73621" stroke-width="4"/>
+<circle cx="972" cy="199.67" r="5" fill="#b73621"/>
+<path d="M972 199.67 L1036 199.67" stroke="#b73621" stroke-width="4"/>
+<circle cx="1036" cy="199.67" r="5" fill="#b73621"/>
+<text x="550" y="429" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52647a">Policy updates after supervised fine-tuning   ·   mean across five runs</text>
+</svg>
